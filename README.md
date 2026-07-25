@@ -1,4 +1,4 @@
-# 📄 Real-Time Vision & Invoice Data Extractor
+# Real-Time Vision & Invoice Data Extractor
 
 > An AI-powered multimodal web application that processes invoice and receipt images in real time, extracts key structured financial details using Vision LLMs, and outputs validated JSON with an editable UI.
 
